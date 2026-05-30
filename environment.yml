@@ -1,0 +1,28 @@
+name: protein-aiml
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+  - pandas
+  - numpy
+  - scikit-learn
+  - biopython
+  - pytorch
+  - torchvision
+  - torchaudio
+  - matplotlib
+  - seaborn
+  - jupyter
+  - notebook
+  - pip:
+      - fair-esm
+      - transformers
+      - accelerate
+      - fastapi
+      - uvicorn
+      - joblib
+      - pydantic

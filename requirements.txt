@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+biopython
+torch
+torchvision
+torchaudio
+matplotlib
+seaborn
+fair-esm
+transformers
+accelerate
+fastapi
+uvicorn
+joblib
+pydantic
