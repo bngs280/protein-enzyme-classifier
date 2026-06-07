@@ -5,7 +5,8 @@ import numpy as np
 
 
 df = pd.read_csv("data/processed/proteins.csv")
-df = df.sample(100)
+df = df.sample(4000)
+# print(df[df["label"] == 1].head(1))
 model, alphabet = esm.pretrained.esm2_t6_8M_UR50D()
 
 batch_converter = alphabet.get_batch_converter()
